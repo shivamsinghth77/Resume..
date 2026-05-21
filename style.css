@@ -1,0 +1,46 @@
+.resume
+{
+    width: 1000px;
+    height: 1100px;
+    margin-left: 0%;
+    margin-top: 2%;
+    
+    
+}
+.text{
+    text-align: left;
+}
+.profile-image{
+ display: flex;
+ gap: 20px;
+}
+.profile-image img{
+    text-align: right;
+    height: 140px;
+    border: 1px solid lightgray;
+    object-fit: cover;
+    background-color: aliceblue;
+    margin-left: 120px;
+    margin-top: 10px;
+}
+.h2{
+ margin: 5px 0;
+ letter-spacing: 1px;
+}
+.h1{
+    font-size: 32px ;
+    text-transform: uppercase;
+}
+.paragraph{
+    padding-right: 5%;
+
+}
+.text-space{
+    text-align: right; 
+    width: 634px;
+
+}
+.text-spaces{
+    text-align: right;
+    width: 690px;
+}
